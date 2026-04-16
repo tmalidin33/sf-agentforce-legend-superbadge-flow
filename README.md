@@ -1,4 +1,4 @@
-# Einstein Superbadge - Flow Workaround
+# Advanced Flow for Agentforce Superbadge - Flow Workaround
 
 This repository contains a metadata workaround for a [known issue](https://help.salesforce.com/s/issue?id=a02Ka00000mnChMIAU) in a Salesforce Superbadge: Advanced Flow for Agentforce, specifically related to the `Send_Esso_Messaging_Session_Transcript` flow.
 
